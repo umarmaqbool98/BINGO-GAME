@@ -1,0 +1,3 @@
+Game Id 8172
+Player 2 wins :hasan
+Player 2 score = 5

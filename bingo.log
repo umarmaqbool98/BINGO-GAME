@@ -1,0 +1,4 @@
+﻿  Source.cpp
+c:\users\hassan maqbool\documents\visual studio 2015\projects\bingo\bingo\source.cpp(324): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  bingo.vcxproj -> C:\Users\Hassan Maqbool\documents\visual studio 2015\Projects\bingo\Debug\bingo.exe
+  bingo.vcxproj -> C:\Users\Hassan Maqbool\documents\visual studio 2015\Projects\bingo\Debug\bingo.pdb (Partial PDB)
